@@ -1,0 +1,78 @@
+{
+  "repo": "ai-quant-trading-discussions-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "ai_quant_trading_discussions_dataset.parquet",
+      "rows": 20597,
+      "bytes": 4336836,
+      "columns": [
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "created_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "story_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "parent_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "story_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "query",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "raw_html",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "subreddit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "num_comments",
+          "type": "BIGINT"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
